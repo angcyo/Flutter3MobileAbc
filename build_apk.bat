@@ -7,12 +7,12 @@ echo 🚀 [1/3] 准备构建配置信息并打包...
 call dart run Flutter3Core/script/build_config.dart
 
 echo ✅ [2/3] 开始执行 Flutter 编译...
-::call flutter build apk --release
-call flutter build apk --release --obfuscate --split-debug-info=build/release_apk_symbols --extra-gen-snapshot-options=--save-obfuscation-map=build/release_apk_symbols/obfuscation.map.json
+call flutter build apk --release
+::call flutter build apk --release --obfuscate --split-debug-info=build/release_apk_symbols --extra-gen-snapshot-options=--save-obfuscation-map=build/release_apk_symbols/obfuscation.map.json
 
 echo 🎉 [3/3] 准备收集产物...
-::call dart run Flutter3Core/script/collect_product.dart
-call dart run Flutter3Core/script/collect_product.dart --collectSymbols=true
+call dart run Flutter3Core/script/collect_product.dart
+::call dart run Flutter3Core/script/collect_product.dart --collectSymbols=true
 
 ::dart run Flutter3Core/script/build.dart -p "com.angcyo.flutter3.abc" -f "pretest" & flutter build apk --release --build-name "1.0.0" --build-number "2"
 ::dart run build_runner build

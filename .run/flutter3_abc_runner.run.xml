@@ -1,0 +1,13 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="flutter3_abc_runner" type="BatchConfigurationType" factoryName="Batch">
+    <module name="Flutter3Abc" />
+    <option name="INTERPRETER_OPTIONS" value="" />
+    <option name="WORKING_DIRECTORY" value="./Flutter3Abc/flutter3_abc" />
+    <option name="PARENT_ENVS" value="true" />
+    <option name="SCRIPT_NAME" value="flutter3_abc_runner.bat" />
+    <option name="PARAMETERS" value="" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

@@ -18,6 +18,13 @@
 
     <!--apk_inspector-->
     <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES" />
+    <!--<queries>
+        <package android:name="com.angcyo.flutter3.abc" />
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent>
+    </queries>-->
 
     <uses-permission android:name="android.permission.INTERNET" />
 
@@ -96,11 +103,13 @@
             <!-- adb shell am start -a android.intent.action.VIEW -d "angcyo://open" -->
             <intent-filter>
                 <action android:name="android.intent.action.VIEW" />
+
                 <category android:name="android.intent.category.DEFAULT" />
                 <category android:name="android.intent.category.BROWSABLE" />
+
                 <data
-                    android:scheme="angcyo"
-                    android:host="open" />
+                    android:host="open"
+                    android:scheme="angcyo" />
             </intent-filter>
 
             <!--https://pub.dev/packages/receive_sharing_intent_plus-->
