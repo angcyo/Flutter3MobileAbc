@@ -16,6 +16,9 @@
         </intent>
     </queries>
 
+    <!--apk_inspector-->
+    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES" />
+
     <uses-permission android:name="android.permission.INTERNET" />
 
     <!--https://pub.dev/packages/flutter_local_notifications-->

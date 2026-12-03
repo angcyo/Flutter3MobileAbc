@@ -41,6 +41,14 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.1.1"
+  apk_inspector:
+    dependency: transitive
+    description:
+      name: apk_inspector
+      sha256: "3df5fef5b9cf0f01be921d6046b6da529c15c1d5813f615602b836ba75a1d01f"
+      url: "https://pub.dev"
+    source: hosted
+    version: "0.1.0"
   app_links:
     dependency: transitive
     description:
